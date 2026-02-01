@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>David Roy A. Northrup | Portfolio</title>
+  <meta name="description" content="Portfolio of David Roy A. Northrup, BSIT Student from Cor Jesu College." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="Go to homepage">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">DRN</span>
+      </a>
+
+      <!-- Pure CSS mobile menu -->
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+      <label class="nav-toggle-btn" for="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </label>
+
+      <div class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="projects.html">Programming</a>
+        <a href="multimedia.html">Multimedia</a>
+        <a href="other-projects.html">Other Projects & Affiliation</a>
+        <a class="btn btn-small" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Part Human, part While(true) loop</p>
+
+          <h1 class="headline">
+            Hello, I'm <br><span class="gradient-text">DAVID ROY A. NORTHRUP</span>
+          </h1>
+
+          <p class="subhead">
+            I build clean, modern digital experiences through <strong>software development</strong>,
+            <strong>game development</strong>, <strong>database design</strong> (MySQL & Firestore),
+            <strong>UI/UX</strong>, and <strong>publication materials</strong>—with strong, organized <strong>documentation</strong>.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn" href="projects.html">View Programming Projects</a>
+            <a class="btn btn-ghost" href="#about">About Me</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="glass-card">
+            <div class="avatar">
+              <div class="avatar-photo">
+                <img
+                  src="img/david-northrup-portrait.png"
+                  alt="Portrait of David Roy A. Northrup"
+                />
+              </div>
+            </div>
+
+            <div class="hero-card-body">
+              <div class="info-list">
+                <div class="info-item">
+                  <span class="info-k">School</span>
+                  <span class="info-v">Cor Jesu College, Inc.</span>
+                </div>
+                <div class="info-item">
+                  <span class="info-k">Location</span>
+                  <span class="info-v">Digos City, Philippines</span>
+                </div>
+                <div class="info-item">
+                  <span class="info-k">Email</span>
+                  <span class="info-v">davidroynorthrup@gmail.com</span>
+                </div>
+              </div>
+
+              <a class="btn btn-small btn-full" href="#contact">Let’s work together</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <h2>About</h2>
+          <p>
+            I’m David Roy A. Northrup, a BSIT student from Cor Jesu College. I work on software and game development,
+            design structured databases (MySQL and Firestore), and create UI/UX designs and publication materials.
+            I’m also strong in documentation—keeping projects organized, clear, and easy to understand.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <h3>What I do</h3>
+            <ul class="checklist">
+              <li>Software development and game development</li>
+              <li>Database design (MySQL, Firestore) and data structure planning</li>
+              <li>UI/UX design (layout, flow, consistency)</li>
+              <li>Publication materials and visual branding for organizations/events</li>
+              <li>Documentation (reports, specs, structured project files)</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>Focus areas</h3>
+            <div class="focus-grid">
+              <div class="focus-item">
+                <div class="focus-title">Software & Systems</div>
+                <div class="focus-sub">Build • Improve • Maintain</div>
+              </div>
+              <div class="focus-item">
+                <div class="focus-title">Game Development</div>
+                <div class="focus-sub">Mechanics • Systems • Polish</div>
+              </div>
+              <div class="focus-item">
+                <div class="focus-title">Databases</div>
+                <div class="focus-sub">MySQL • Firestore • Structure</div>
+              </div>
+              <div class="focus-item">
+                <div class="focus-title">UI/UX + Pubmats</div>
+                <div class="focus-sub">Design • Branding • Assets</div>
+              </div>
+              <div class="focus-item">
+                <div class="focus-title">Documentation</div>
+                <div class="focus-sub">Clear • Organized • Reliable</div>
+              </div>
+              <div class="focus-item">
+                <div class="focus-title">Creative Editing</div>
+                <div class="focus-sub">Photo • Video • Presentation</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Work</h2>
+          <p>Highlights pulled from my GitHub repositories (edit these anytime).</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="work-card">
+            <div class="work-top">
+              <h3 class="work-title">FlippyCard</h3>
+              <span class="badge">Mobile App</span>
+            </div>
+            <p class="work-desc">
+              A capstone Flutter app that turns study materials into flashcards and gamified quizzes, with performance tracking and feedback.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Dart</span>
+              <span class="tag">Flutter</span>
+              <span class="tag">Capstone</span>
+            </div>
+            <div class="work-actions">
+              <a class="link" href="https://github.com/David-Roy-Northrup/FlippyCard" target="_blank" rel="noreferrer">Repository →</a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-top">
+              <h3 class="work-title">CCIS-IVEE (Mobile Attendance)</h3>
+              <span class="badge">System</span>
+            </div>
+            <p class="work-desc">
+              A mobile student attendance system developed for the CCIS department and affiliated academic organizations.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Dart</span>
+              <span class="tag">Mobile</span>
+              <span class="tag">Attendance</span>
+            </div>
+            <div class="work-actions">
+              <a class="link" href="https://github.com/David-Roy-Northrup/CCIS-IVEE-Instant-Verification-of-Entries-and-Exits-" target="_blank" rel="noreferrer">Repository →</a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-top">
+              <h3 class="work-title">MiseriorPulse</h3>
+              <span class="badge">System</span>
+            </div>
+            <p class="work-desc">
+              A student attendance system for Cor Jesu College, featuring tracking, secure storage, and dashboard analytics.
+            </p>
+            <div class="tag-row">
+              <span class="tag">C#</span>
+              <span class="tag">PHP</span>
+              <span class="tag">Attendance</span>
+            </div>
+            <div class="work-actions">
+              <a class="link" href="https://github.com/David-Roy-Northrup/MiseriorPulse" target="_blank" rel="noreferrer">Repository →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP -->
+    <section class="section" id="leadership">
+      <div class="container">
+        <div class="section-head">
+          <h2>Leadership & Organizations</h2>
+          <p>Student leadership roles and involvement in campus organizations.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="work-card">
+            <div class="work-top">
+              <h3 class="work-title">CCIS Executive Secretary</h3>
+              <span class="badge">Leadership</span>
+            </div>
+            <p class="work-desc">
+              Supports CCIS operations through coordination, structured documentation, and administrative assistance to keep organizational work smooth.
+            </p>
+            <div class="tag-row">
+              <span class="tag">CJC CCIS</span>
+              <span class="tag">2023–Present</span>
+              <span class="tag">Documentation</span>
+            </div>
+            <div class="work-actions">
+              <a class="link" href="other-projects.html#leadership">See more →</a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-top">
+              <h3 class="work-title">CCIS Creatives Committee Head</h3>
+              <span class="badge">Leadership</span>
+            </div>
+            <p class="work-desc">
+              Leads the department’s visuals and branding by producing publication materials and ensuring consistent design standards for CCIS events and announcements.
+            </p>
+            <div class="tag-row">
+              <span class="tag">CJC CCIS</span>
+              <span class="tag">2024–2025</span>
+              <span class="tag">Branding</span>
+            </div>
+            <div class="work-actions">
+              <a class="link" href="other-projects.html#leadership">See more →</a>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-top">
+              <h3 class="work-title">ACSS Assistant Secretary</h3>
+              <span class="badge">Leadership</span>
+            </div>
+            <p class="work-desc">
+              Assisted with meeting notes, records management, and internal coordination to support ACSS activities and documentation.
+            </p>
+            <div class="tag-row">
+              <span class="tag">CJC ACSS</span>
+              <span class="tag">2022–2023</span>
+              <span class="tag">Records</span>
+            </div>
+            <div class="work-actions">
+              <a class="link" href="other-projects.html#leadership">See more →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT (narrow + LEFT-aligned) -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p>You can reach me through these links.</p>
+        </div>
+
+        <div class="contact-wrap">
+          <div class="panel">
+            <h3>Let’s connect</h3>
+            <p class="muted">
+              If you want to collaborate, hire, or ask about my projects, feel free to reach out.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-k">Email</span>
+                <a class="contact-v" href="mailto:davidroynorthrup@gmail.com">davidroynorthrup@gmail.com</a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-k">GitHub</span>
+                <a class="contact-v" href="https://github.com/David-Roy-Northrup" target="_blank" rel="noreferrer">
+                  github.com/David-Roy-Northrup
+                </a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-k">Facebook</span>
+                <a class="contact-v" href="https://facebook.com/david.northrup.08" target="_blank" rel="noreferrer">
+                  facebook.com/david.northrup.08
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <p class="tiny muted">© 2026 David Roy A. Northrup</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
